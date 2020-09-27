@@ -5,7 +5,7 @@
 id와 password 값을 getParameter로 받음
 로그인이 실패하면 loginFail, 로그인이 성공하면 loginSuccess
 ### Doregister.java
-id, password, name, gender, email 값을 받아 null이면 error, 성공하면 registerSuccess
+회원가입에 성공하면 registerSuccess 화면
 ### Home.java
 login하거나 register할 수 있음
 
